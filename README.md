@@ -1,5 +1,7 @@
 # Quotes
 
+<p align="center"><img src="brand/banner.svg" alt="quotes app - a quotes browser" width="100%"></p>
+
 A quotes browsing app built on the **Google AI Studio “Nextn” Next.js starter**.
 
 **Stack:** Next.js (App Router), TypeScript, Tailwind CSS, Radix/shadcn components,
